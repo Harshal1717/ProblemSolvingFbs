@@ -1,0 +1,2 @@
+This is how we camn create new file
+This is from append function. New data added successfully without deleting previous one 
